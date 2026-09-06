@@ -8,15 +8,6 @@
       "note": "",
       "start": "2026-09-03T06:00:00",
       "end": "2026-09-03T17:00:00"
-    },
-    {
-      "company": "ChemStation",
-      "logo": "logos/chemstation.png",
-      "brandColor": "#169590",
-      "theme": "light",
-      "note": "",
-      "start": "2026-09-06T17:05:00",
-      "end": "2026-09-06T17:06:00"
     }
   ]
 }
